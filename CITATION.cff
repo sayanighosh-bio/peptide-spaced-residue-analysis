@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original dissertation."
+title: "Peptide Spaced Residue Analysis (archival research portfolio)"
+authors:
+  - family-names: Ghosh
+    given-names: Sayani
+preferred-citation:
+  type: thesis
+  title: "Sequence-based analysis of antimicrobial peptide databases to design a novel peptide with potent antibacterial activity"
+  authors:
+    - family-names: Ghosh
+      given-names: Sayani
+  year: 2024
+  institution:
+    name: "National Institute of Technology Durgapur"
