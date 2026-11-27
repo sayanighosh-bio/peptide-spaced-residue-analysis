@@ -70,6 +70,7 @@ Syntax was checked without executing any analysis. The original results have not
 - [Antimicrobial Peptide Dataset Curation](https://github.com/sayanighosh-bio/amp-dataset-curation)
 - [Antimicrobial Peptide Sequence Composition Analysis](https://github.com/sayanighosh-bio/amp-sequence-composition-analysis)
 
+[View full academic research portfolio](https://github.com/sayanighosh-bio)
 ## Citation and provenance
 
 Ghosh, S. (2024). *Sequence-based analysis of antimicrobial peptide databases to design a novel peptide with potent antibacterial activity*. M.Tech dissertation, Department of Biotechnology, National Institute of Technology Durgapur, India. Supervisor: Dr. Sudipta Mondal.
